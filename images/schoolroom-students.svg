@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Schoolroom student directory interface preview</title>
+  <desc id="desc">Illustrative student list screen with a search field, student table, and profile card.</desc>
+  <rect width="1200" height="760" rx="22" fill="#f5f7fb"/>
+  <rect width="255" height="760" rx="22" fill="#1f2a44"/>
+  <rect x="232" width="23" height="760" fill="#1f2a44"/>
+  <text x="32" y="52" fill="#fff" font-family="Arial, sans-serif" font-size="25" font-weight="700">🎓 Schoolroom</text>
+  <text x="32" y="81" fill="#a9b3c9" font-family="Arial, sans-serif" font-size="14">Students, teachers and grades</text>
+  <text x="39" y="181" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Overview</text>
+  <rect x="18" y="198" width="218" height="42" rx="9" fill="#f2b33d"/>
+  <text x="39" y="225" fill="#1f2a44" font-family="Arial, sans-serif" font-size="16" font-weight="700">Students</text>
+  <text x="39" y="271" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Teachers</text>
+  <text x="39" y="313" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Add student</text>
+  <text x="39" y="355" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Add teacher</text>
+  <text x="39" y="397" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Enter grades</text>
+  <text x="296" y="67" fill="#1f2a44" font-family="Arial, sans-serif" font-size="32" font-weight="700">Students</text>
+  <text x="296" y="98" fill="#66718a" font-family="Arial, sans-serif" font-size="15">Search, review, and manage student records</text>
+  <rect x="296" y="124" width="861" height="54" rx="10" fill="#fff" stroke="#dde2ec"/>
+  <circle cx="321" cy="150" r="8" fill="none" stroke="#66718a" stroke-width="2"/>
+  <line x1="327" y1="156" x2="334" y2="163" stroke="#66718a" stroke-width="2"/>
+  <text x="348" y="156" fill="#8992a6" font-family="Arial, sans-serif" font-size="15">Search by name or roll number</text>
+  <rect x="296" y="197" width="861" height="242" rx="12" fill="#fff" stroke="#dde2ec"/>
+  <rect x="297" y="198" width="859" height="46" rx="11" fill="#f8f9fc"/>
+  <text x="320" y="227" fill="#66718a" font-family="Arial, sans-serif" font-size="13" font-weight="700">ROLL NO.</text>
+  <text x="438" y="227" fill="#66718a" font-family="Arial, sans-serif" font-size="13" font-weight="700">NAME</text>
+  <text x="653" y="227" fill="#66718a" font-family="Arial, sans-serif" font-size="13" font-weight="700">AGE</text>
+  <text x="727" y="227" fill="#66718a" font-family="Arial, sans-serif" font-size="13" font-weight="700">SUBJECTS</text>
+  <text x="858" y="227" fill="#66718a" font-family="Arial, sans-serif" font-size="13" font-weight="700">AVERAGE</text>
+  <text x="320" y="279" fill="#55607a" font-family="Arial, sans-serif" font-size="15">ST-104</text>
+  <text x="438" y="279" fill="#1f2a44" font-family="Arial, sans-serif" font-size="15" font-weight="700">Avery Chen</text>
+  <text x="653" y="279" fill="#55607a" font-family="Arial, sans-serif" font-size="15">14</text>
+  <text x="727" y="279" fill="#55607a" font-family="Arial, sans-serif" font-size="15">3</text>
+  <rect x="858" y="261" width="154" height="25" rx="12" fill="#e5f3ef"/>
+  <rect x="858" y="261" width="143" height="25" rx="12" fill="#2f7d6b"/>
+  <text x="1026" y="279" fill="#1f2a44" font-family="Arial, sans-serif" font-size="15" font-weight="700">94.0</text>
+  <line x1="318" y1="301" x2="1135" y2="301" stroke="#edf0f5"/>
+  <text x="320" y="337" fill="#55607a" font-family="Arial, sans-serif" font-size="15">ST-105</text>
+  <text x="438" y="337" fill="#1f2a44" font-family="Arial, sans-serif" font-size="15" font-weight="700">Jordan Lee</text>
+  <text x="653" y="337" fill="#55607a" font-family="Arial, sans-serif" font-size="15">15</text>
+  <text x="727" y="337" fill="#55607a" font-family="Arial, sans-serif" font-size="15">4</text>
+  <rect x="858" y="319" width="154" height="25" rx="12" fill="#e5f3ef"/>
+  <rect x="858" y="319" width="139" height="25" rx="12" fill="#2f7d6b"/>
+  <text x="1026" y="337" fill="#1f2a44" font-family="Arial, sans-serif" font-size="15" font-weight="700">91.5</text>
+  <line x1="318" y1="359" x2="1135" y2="359" stroke="#edf0f5"/>
+  <text x="320" y="395" fill="#55607a" font-family="Arial, sans-serif" font-size="15">ST-106</text>
+  <text x="438" y="395" fill="#1f2a44" font-family="Arial, sans-serif" font-size="15" font-weight="700">Morgan Patel</text>
+  <text x="653" y="395" fill="#55607a" font-family="Arial, sans-serif" font-size="15">13</text>
+  <text x="727" y="395" fill="#55607a" font-family="Arial, sans-serif" font-size="15">2</text>
+  <rect x="858" y="377" width="154" height="25" rx="12" fill="#e5f3ef"/>
+  <rect x="858" y="377" width="133" height="25" rx="12" fill="#2f7d6b"/>
+  <text x="1026" y="395" fill="#1f2a44" font-family="Arial, sans-serif" font-size="15" font-weight="700">88.0</text>
+  <text x="296" y="486" fill="#1f2a44" font-family="Arial, sans-serif" font-size="22" font-weight="700">Student profile</text>
+  <rect x="296" y="507" width="354" height="188" rx="13" fill="#fff" stroke="#dde2ec"/>
+  <text x="322" y="550" fill="#1f2a44" font-family="Arial, sans-serif" font-size="23" font-weight="700">Avery Chen</text>
+  <text x="322" y="582" fill="#66718a" font-family="Arial, sans-serif" font-size="15">Roll no: ST-104</text>
+  <text x="322" y="609" fill="#66718a" font-family="Arial, sans-serif" font-size="15">Age: 14</text>
+  <text x="322" y="636" fill="#66718a" font-family="Arial, sans-serif" font-size="15">Email: avery@example.test</text>
+  <rect x="322" y="653" width="139" height="27" rx="13" fill="#fdf1d6"/>
+  <text x="337" y="672" fill="#7a5300" font-family="Arial, sans-serif" font-size="14" font-weight="700">Average 94.0</text>
+  <rect x="671" y="507" width="486" height="188" rx="13" fill="#fff" stroke="#dde2ec"/>
+  <text x="697" y="550" fill="#1f2a44" font-family="Arial, sans-serif" font-size="20" font-weight="700">Grades by subject</text>
+  <line x1="713" y1="657" x2="1118" y2="657" stroke="#dce2ed" stroke-width="2"/>
+  <rect x="754" y="583" width="62" height="74" rx="6" fill="#f2b33d"/>
+  <rect x="861" y="567" width="62" height="90" rx="6" fill="#f2b33d"/>
+  <rect x="968" y="594" width="62" height="63" rx="6" fill="#f2b33d"/>
+  <text x="757" y="679" fill="#66718a" font-family="Arial, sans-serif" font-size="12">Math</text>
+  <text x="856" y="679" fill="#66718a" font-family="Arial, sans-serif" font-size="12">Science</text>
+  <text x="964" y="679" fill="#66718a" font-family="Arial, sans-serif" font-size="12">English</text>
+  <text x="296" y="735" fill="#8992a6" font-family="Arial, sans-serif" font-size="12">Illustrative UI preview · fictional example records</text>
+</svg>

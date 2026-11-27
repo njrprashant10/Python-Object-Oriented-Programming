@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Schoolroom overview interface preview</title>
+  <desc id="desc">Illustrative school management dashboard showing student, teacher, and grade metrics, a subject chart, and top students.</desc>
+  <rect width="1200" height="760" rx="22" fill="#f5f7fb"/>
+  <rect width="255" height="760" rx="22" fill="#1f2a44"/>
+  <rect x="232" width="23" height="760" fill="#1f2a44"/>
+  <text x="32" y="52" fill="#fff" font-family="Arial, sans-serif" font-size="25" font-weight="700">🎓 Schoolroom</text>
+  <text x="32" y="81" fill="#a9b3c9" font-family="Arial, sans-serif" font-size="14">Students, teachers and grades</text>
+  <text x="32" y="139" fill="#a9b3c9" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">NAVIGATION</text>
+  <rect x="18" y="156" width="218" height="42" rx="9" fill="#f2b33d"/>
+  <text x="39" y="183" fill="#1f2a44" font-family="Arial, sans-serif" font-size="16" font-weight="700">Overview</text>
+  <text x="39" y="229" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Students</text>
+  <text x="39" y="271" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Teachers</text>
+  <text x="39" y="313" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Add student</text>
+  <text x="39" y="355" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Add teacher</text>
+  <text x="39" y="397" fill="#e8ecf5" font-family="Arial, sans-serif" font-size="16">Enter grades</text>
+  <text x="296" y="67" fill="#1f2a44" font-family="Arial, sans-serif" font-size="32" font-weight="700">Overview</text>
+  <text x="296" y="98" fill="#66718a" font-family="Arial, sans-serif" font-size="15">A snapshot of your school records</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="296" y="128" width="198" height="110" rx="13" fill="#fff" stroke="#dde2ec"/>
+    <rect x="296" y="128" width="5" height="110" rx="3" fill="#f2b33d"/>
+    <text x="318" y="160" fill="#66718a" font-size="14" font-weight="700">Students</text>
+    <text x="318" y="210" fill="#1f2a44" font-size="32" font-weight="700">24</text>
+    <rect x="509" y="128" width="198" height="110" rx="13" fill="#fff" stroke="#dde2ec"/>
+    <rect x="509" y="128" width="5" height="110" rx="3" fill="#f2b33d"/>
+    <text x="531" y="160" fill="#66718a" font-size="14" font-weight="700">Teachers</text>
+    <text x="531" y="210" fill="#1f2a44" font-size="32" font-weight="700">6</text>
+    <rect x="722" y="128" width="198" height="110" rx="13" fill="#fff" stroke="#dde2ec"/>
+    <rect x="722" y="128" width="5" height="110" rx="3" fill="#f2b33d"/>
+    <text x="744" y="160" fill="#66718a" font-size="14" font-weight="700">Grades recorded</text>
+    <text x="744" y="210" fill="#1f2a44" font-size="32" font-weight="700">58</text>
+    <rect x="935" y="128" width="222" height="110" rx="13" fill="#fff" stroke="#dde2ec"/>
+    <rect x="935" y="128" width="5" height="110" rx="3" fill="#f2b33d"/>
+    <text x="957" y="160" fill="#66718a" font-size="14" font-weight="700">School average</text>
+    <text x="957" y="210" fill="#1f2a44" font-size="32" font-weight="700">84.6</text>
+  </g>
+  <rect x="296" y="264" width="520" height="435" rx="14" fill="#fff" stroke="#dde2ec"/>
+  <text x="322" y="303" fill="#1f2a44" font-family="Arial, sans-serif" font-size="21" font-weight="700">Average by subject</text>
+  <text x="322" y="329" fill="#66718a" font-family="Arial, sans-serif" font-size="13">Average marks across recorded grades</text>
+  <line x1="350" y1="623" x2="782" y2="623" stroke="#dce2ed" stroke-width="2"/>
+  <line x1="350" y1="375" x2="350" y2="623" stroke="#dce2ed" stroke-width="2"/>
+  <line x1="350" y1="561" x2="782" y2="561" stroke="#edf0f5"/>
+  <line x1="350" y1="499" x2="782" y2="499" stroke="#edf0f5"/>
+  <line x1="350" y1="437" x2="782" y2="437" stroke="#edf0f5"/>
+  <rect x="392" y="438" width="62" height="185" rx="7" fill="#2f7d6b"/>
+  <rect x="481" y="401" width="62" height="222" rx="7" fill="#2f7d6b"/>
+  <rect x="570" y="463" width="62" height="160" rx="7" fill="#2f7d6b"/>
+  <rect x="659" y="422" width="62" height="201" rx="7" fill="#2f7d6b"/>
+  <text x="387" y="650" fill="#66718a" font-family="Arial, sans-serif" font-size="13">Math</text>
+  <text x="472" y="650" fill="#66718a" font-family="Arial, sans-serif" font-size="13">Science</text>
+  <text x="565" y="650" fill="#66718a" font-family="Arial, sans-serif" font-size="13">English</text>
+  <text x="660" y="650" fill="#66718a" font-family="Arial, sans-serif" font-size="13">History</text>
+  <rect x="834" y="264" width="323" height="435" rx="14" fill="#fff" stroke="#dde2ec"/>
+  <text x="860" y="303" fill="#1f2a44" font-family="Arial, sans-serif" font-size="21" font-weight="700">Top students</text>
+  <text x="860" y="329" fill="#66718a" font-family="Arial, sans-serif" font-size="13">By average across subjects</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="860" y="356" width="271" height="72" rx="9" fill="#f8f9fc"/>
+    <text x="878" y="385" fill="#1f2a44" font-size="15" font-weight="700">Avery Chen</text>
+    <text x="878" y="408" fill="#66718a" font-size="13">3 subjects</text>
+    <text x="1070" y="393" fill="#2f7d6b" font-size="18" font-weight="700">94.0</text>
+    <rect x="860" y="440" width="271" height="72" rx="9" fill="#f8f9fc"/>
+    <text x="878" y="469" fill="#1f2a44" font-size="15" font-weight="700">Jordan Lee</text>
+    <text x="878" y="492" fill="#66718a" font-size="13">4 subjects</text>
+    <text x="1070" y="477" fill="#2f7d6b" font-size="18" font-weight="700">91.5</text>
+    <rect x="860" y="524" width="271" height="72" rx="9" fill="#f8f9fc"/>
+    <text x="878" y="553" fill="#1f2a44" font-size="15" font-weight="700">Morgan Patel</text>
+    <text x="878" y="576" fill="#66718a" font-size="13">2 subjects</text>
+    <text x="1070" y="561" fill="#2f7d6b" font-size="18" font-weight="700">88.0</text>
+  </g>
+  <text x="296" y="735" fill="#8992a6" font-family="Arial, sans-serif" font-size="12">Illustrative UI preview · fictional example records</text>
+</svg>

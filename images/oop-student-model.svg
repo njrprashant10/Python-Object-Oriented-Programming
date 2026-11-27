@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+  <title id="title">Student class and instance model</title>
+  <desc id="desc">A Student class with attributes and methods connected to two separate student objects.</desc>
+  <rect width="1000" height="460" rx="24" fill="#f5f7fb"/>
+  <text x="54" y="58" fill="#1f2a44" font-family="Arial, sans-serif" font-size="26" font-weight="700">A class describes objects; each object keeps its own state</text>
+  <rect x="54" y="100" width="424" height="302" rx="18" fill="#fff" stroke="#dce2ed" stroke-width="2"/>
+  <path d="M54 118a18 18 0 0 1 18-18h388a18 18 0 0 1 18 18v48H54z" fill="#1f2a44"/>
+  <text x="82" y="144" fill="#fff" font-family="Arial, sans-serif" font-size="23" font-weight="700">class Student</text>
+  <text x="82" y="205" fill="#55607a" font-family="Arial, sans-serif" font-size="15" font-weight="700">INSTANCE ATTRIBUTES</text>
+  <text x="82" y="238" fill="#1f2a44" font-family="Consolas, monospace" font-size="18">name · roll_no · marks</text>
+  <line x1="82" y1="261" x2="450" y2="261" stroke="#e5e9f0" stroke-width="2"/>
+  <text x="82" y="294" fill="#55607a" font-family="Arial, sans-serif" font-size="15" font-weight="700">BEHAVIOR</text>
+  <text x="82" y="327" fill="#1f2a44" font-family="Consolas, monospace" font-size="17">update_marks(...)</text>
+  <text x="82" y="356" fill="#1f2a44" font-family="Consolas, monospace" font-size="17">show_details()</text>
+  <text x="82" y="384" fill="#1f2a44" font-family="Consolas, monospace" font-size="17">find_student_by_roll(...)</text>
+  <path d="M505 250h70" stroke="#2f7d6b" stroke-width="4" stroke-linecap="round"/>
+  <path d="m564 240 12 10-12 10" fill="none" stroke="#2f7d6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="511" y="228" fill="#2f7d6b" font-family="Arial, sans-serif" font-size="14" font-weight="700">creates</text>
+  <rect x="605" y="117" width="340" height="116" rx="16" fill="#fff" stroke="#dce2ed" stroke-width="2"/>
+  <circle cx="640" cy="153" r="13" fill="#f2b33d"/>
+  <text x="667" y="159" fill="#1f2a44" font-family="Arial, sans-serif" font-size="19" font-weight="700">Student instance A</text>
+  <text x="635" y="194" fill="#55607a" font-family="Consolas, monospace" font-size="15">name = "Avery" · marks = 88</text>
+  <rect x="605" y="266" width="340" height="116" rx="16" fill="#fff" stroke="#dce2ed" stroke-width="2"/>
+  <circle cx="640" cy="302" r="13" fill="#2f7d6b"/>
+  <text x="667" y="308" fill="#1f2a44" font-family="Arial, sans-serif" font-size="19" font-weight="700">Student instance B</text>
+  <text x="635" y="343" fill="#55607a" font-family="Consolas, monospace" font-size="15">name = "Jordan" · marks = 94</text>
+</svg>
